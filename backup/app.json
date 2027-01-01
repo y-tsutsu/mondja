@@ -558,6 +558,15 @@
   }
 },
 {
+  "model": "app.tag",
+  "pk": 71,
+  "fields": {
+    "name": "Codex",
+    "pub_date": "2026-10-01T11:50:10.694Z",
+    "user": 2
+  }
+},
+{
   "model": "app.memo",
   "pk": 1,
   "fields": {
@@ -4130,6 +4139,21 @@
     "tags": [
       1,
       52
+    ]
+  }
+},
+{
+  "model": "app.memo",
+  "pk": 299,
+  "fields": {
+    "title": "Tmux上でCodexのスクロールを有効化",
+    "content": "# config.tomlでalternate screenを無向設定\r\n\r\n`~/.codex/config.toml`に設定追加\r\n\r\n```ini\r\n[tui]\r\nalternate_screen = \"never\"\r\n```",
+    "pub_date": "2026-10-01T11:50:10.654Z",
+    "user": 2,
+    "tags": [
+      1,
+      52,
+      71
     ]
   }
 }

@@ -5,7 +5,7 @@
 Simple memo web application.
 
 # Requirements
-* Python: 3.14
+* Python: 3.15
 * Django: 6.1
 
 # Run
